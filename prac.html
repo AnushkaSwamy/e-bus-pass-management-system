@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Pass</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('bus_pass_background.jpg'); 
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        .bus-pass {
+            background-image: url('white-st.jpeg') ;
+            background-color: white;
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .bus-pass img {
+            max-width: 10%;
+        }
+
+        .details {
+            margin-top: 20px;
+        }
+
+        .download-btn {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="bus-pass">
+    <img src="white-st.jpeg" alt="Bus Pass"> 
+    <div class="details">
+        <p><strong>Name:</strong> John Doe</p>
+        <p><strong>Route:</strong> Route XYZ</p>
+        <p><strong>Bus Pass Type:</strong> Monthly Pass</p>
+        <p><strong>Issued From:</strong> November 1, 2023</p>
+        <p><strong>Valid Till:</strong> November 30, 2023</p>
+    </div>
+    <div class="download-btn">
+        <a href="#" download="bus_pass_john_doe.png">
+            <button>Download Bus Pass</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
